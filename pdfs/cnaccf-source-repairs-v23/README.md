@@ -1,0 +1,14 @@
+# CNACCF: lote 91
+
+Copias de los PDF oficiales de la CSJN cotejados con los expedientes de JurisBot.
+
+| Caso | SHA-256 |
+| --- | --- |
+| 14271 | `bd0573561a8eaa7dbf61f1bfa7485ce788ba0f720615fb3709fa6ce83006944e` |
+| 14272 | `af9ad7cdc442fe3cd297e16e47ba43e8dabb5e08cfac746b33911cdfa621c22e` |
+| 14274 | `0f2bb3c60b7260de84975c603134c7a7bc89a50295dd936ff40ad0a7b0ec12fe` |
+| 14275 | `8a0e46d7adda10a6eeaf144f5892e5de083f7265efa410740f0ff3c475b0a0c8` |
+| 14279 | `d38f54e974d08f592d7ef6f26f9e5e20b923cb42f702935f98751aba8e544889` |
+| 14280 | `c2eedfd6ef610f9eb7008c6ec7cf41b3bdc30aee14294e2c85287e3e73e3f612` |
+| 14283 | `d5a94f70c0c831b99be789896ec4784d340889a77dfc9b18948b7c18403bdcd7` |
+| 14291 | `a27be353bd8e2e8cd3a69a4a793f9a5f87cf45f00702c4a66bdeaee4f98442b7` |
